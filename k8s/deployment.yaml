@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: petclinic
-          image: 808985145578.dkr.ecr.ap-northeast-2.amazonaws.com/fs-petclinic-repo:ab251938c3b8f15c0813344e4b3dd64937e0037b
+          image: 808985145578.dkr.ecr.ap-northeast-2.amazonaws.com/fs-petclinic-repo:9a836a5fadfa45d5284e578c8eb45cc20ba578f4
           ports:
             - containerPort: 8080
           resources:
