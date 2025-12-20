@@ -1,2 +1,0 @@
-# GitOps_study
-GitOps 
